@@ -1,0 +1,2 @@
+# ayurvedics
+ayurvedics
